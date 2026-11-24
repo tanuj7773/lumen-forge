@@ -137,3 +137,7 @@ coverage/
 *.temp
 *.old
 *.orig
+*.db
+*.pyc
+__pycache__/
+backend/backups/
